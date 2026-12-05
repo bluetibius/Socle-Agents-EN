@@ -9,6 +9,10 @@ A mission prompt says "Apply the mission template" and carries only the
 **delta**: objectives, expected baseline, lanes, specific prohibitions, fallback
 priorities. Template: [template-mission-prompt.md](template-mission-prompt.md).
 
+A single piece of work whose steps follow one another falls under
+`phased-work`; this template applies to its parallel lanes and its final
+report.
+
 ## 0. Route first
 
 Before composing the lanes, the session applies `routing`: which roles are

@@ -1,5 +1,33 @@
 # Changelog
 
+## 0.12.0 — 05/12/2026
+
+French work opened on 05/12/2026 at 09:27:41 (Europe/Brussels), under
+0.12.0-dev.20261205092741; translation made on the day of the French release.
+No existing name changes. New name: `chantier-en-phases` → `phased-work`.
+
+### New
+
+- `phased-work` (`chantier-en-phases`): multi-step work in fresh-context
+  phases (analysis, specification, steps), linked by `analyse.md` and
+  `spec.md`. Step-by-step mode, or autonomous: one round of questions, then
+  one sub-agent per phase and per step, bounded returns, named stopping cases,
+  resumption from the spec. Step brief template.
+- `routing` and `multi-agent-mission` point to it.
+- `working-principles`: "Context economy" section (long outputs reduced, full
+  log to a file, read once, broad reads delegated to a light model, short
+  instructions).
+
+Minor version: one backward-compatible capability. Version 0.11.0, reserved by
+a piece of work still open, is not published: that work will take a later
+number.
+
+### Operations
+
+Update the marketplace, then the plugin, and open a new session:
+`claude plugin marketplace update socle-agents-en`, then
+`claude plugin update socle-en@socle-agents-en`.
+
 ## 0.10.0 — 26/11/2026
 
 French work opened on 26/11/2026 at 19:35:01 (Europe/Brussels), under

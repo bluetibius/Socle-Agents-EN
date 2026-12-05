@@ -34,6 +34,7 @@ session carries it out.
 | deployment, gate, scheduled task, monitoring, backup, server configuration | `devops` |
 | more than a few files, or a non-obvious implementation order | `technical-analyst` |
 | observable behaviour changed | `tester` (at minimum: a regression test) |
+| multi-step work to carry from start to finish | `phased-work` (one phase or one step per agent) |
 | parallel lanes of a mission | `developer`, one instance per lane |
 | new feature or evolving data | `autonomy-auditor` before "done" |
 | a result declared by another agent or a lane | `refutation-reviewer` |

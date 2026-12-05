@@ -35,6 +35,7 @@ declared as a deviation, with its withdrawal condition.
 | `product-autonomy` | the product runs its own operation; ten questions |
 | `repository-instructions` | writing an `AGENTS.md` |
 | `multi-agent-mission` | lanes, review by refutation, final report |
+| `phased-work` | multi-step work in fresh contexts, step by step or autonomous after one round of questions |
 | `memory-and-roadmap` | shared product memory, documentation closing |
 | `data-and-migrations` | test databases, migrations, simulation, restore, absence ≠ zero |
 | `safe-operations` | one task one clock, locks, real-people actions, measuring after deployment |

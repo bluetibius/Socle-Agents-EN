@@ -99,6 +99,21 @@ of the guarantee.
   without `--dry-run`).
 - When in doubt about a command, it is forbidden: ask the main session.
 
+## Context economy
+
+Everything that enters the context is paid for again on every request.
+
+- **Long outputs** (tests, builds, gates, logs): the full log goes to a file;
+  only the failure lines, the counts, the tail, the exit code and the log path
+  are shown. The profile may provide the tool.
+- **Read once**: a file already read in the context is not read again; read
+  the useful range when you know which one.
+- **Broad reads and searches**: handed to a reading agent on a light model,
+  which returns the conclusion and the paths, not the content of the files.
+- **Instructions**: short rules in `AGENTS.md`, long procedures in `docs/`,
+  read on demand (`repository-instructions`).
+- A multi-step piece of work: `phased-work`.
+
 ## What the agent does not decide
 
 A business, operations or security decision not yet taken stays with the
@@ -113,4 +128,4 @@ the owner.
 `repository-instructions`, `multi-agent-mission`, `memory-and-roadmap`,
 `data-and-migrations`, `safe-operations`, `hermetic-tests`,
 `ux-doctrine`, `routing`, `deliverables`, `critical-analysis`,
-`post-work-verification`.
+`post-work-verification`, `phased-work`.
