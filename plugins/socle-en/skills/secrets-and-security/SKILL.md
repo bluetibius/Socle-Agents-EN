@@ -13,6 +13,11 @@ URL, a log, a report, an output, a commit message.
 - We **count**, **mask** or **hash** instead of quoting.
 - `.env.example` (or equivalent) keeps its secrets empty.
 - Negative tests use artificial values.
+- A service key (third-party API, storage, mail, maps) never appears in code or
+  a resource served to the browser or to an installed application: it lives on
+  the server side, and the client calls the server. If a third party imposes a
+  client-side key, it is restricted (origin, quota, scope) at the third party
+  and treated as public.
 - No copy of production data on a development workstation.
 
 ## Surfaces
@@ -42,12 +47,47 @@ route carries one:
   reading and machine paths do not depend on it.
 - Access decided at two levels when the product provides for it: a right
   granted by the identity service **and** a local authorisation.
+- The role is checked **on the server side, on every route** it protects:
+  page, read JSON, write, export, task. Hiding a link or a button is not a
+  guard. The structural test that lists the administration routes checks that
+  an ordinary account is refused there, including on the route no link
+  reaches.
 - A public client (installed application, third-party integration) has no
   secret: a `client_secret` in its repository is a blocking defect.
 - An OAuth redirect is exact and declared per environment; never a test address
   declared in production.
 - A service does not read another's tables: it goes through its contract (OIDC,
   API, events).
+
+### Password sign-in
+
+An entry that checks a password limits failures, and the limit is measured on
+**two independent counters**:
+
+- **per identifier alone**, over a long window (around fifteen minutes or
+  more): it sees a thousand passwords tried on one account, wherever they come
+  from;
+- **per address alone**: it sees one password tried on a thousand accounts.
+
+A counter on the identifier + address **pair** is neither of the two: it
+restarts from zero at every change of address, and rotating addresses is
+enough to try passwords endlessly on the same account. It may be added to the
+other two, never replace them.
+
+- A counter's key does not contain the identifier in clear (hashed): the
+  counter's storage is often a shared cache.
+- A success resets the identifier's counter, not the address's.
+- If the counter's storage is unavailable, the entry does not open unguarded:
+  refuse, or fall back on a counter the client cannot empty. A counter kept in
+  the client's session (which it discards by deleting its cookie) is not a
+  fallback.
+- The response is the same for an unknown account, a wrong password and a
+  disabled account; so is the response time (check a dummy hash when the
+  account does not exist).
+- The same ceiling applies to the second factor and to any one-time code typed
+  by the user.
+- A test checks, for each entry of this kind, that both counters exist and that
+  a change of address does not release the identifier's counter.
 
 ## Outgoing requests and local interfaces
 

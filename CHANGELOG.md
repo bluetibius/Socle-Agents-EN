@@ -1,5 +1,37 @@
 # Changelog
 
+## 0.14.0 — 05/12/2026
+
+French work opened on 18/11/2026 as 0.9.0-dev.20261118181843, renumbered
+0.14.0 on 05/12/2026 after integrating 0.13.0; translation made on the day of
+the French release. No existing skill or agent name changes.
+
+### New
+
+- `secrets-and-security` ("Entry points"): "Password sign-in" subsection. Two
+  independent counters, per identifier alone over a long window and per
+  address alone; a counter on the identifier + address pair replaces neither
+  (rotating addresses empties it). Hashed key, no unguarded entry if the
+  counter's storage fails (a session counter is not a fallback), identical
+  response and duration for an unknown account, a wrong password and a
+  disabled account, same ceiling for the second factor, structural test of
+  both counters.
+- `secrets-and-security` ("Entry points"): the role is checked on the server
+  side on every route it protects, a hidden link is not a guard, and a
+  structural test checks that an ordinary account is refused on every
+  administration route.
+- `secrets-and-security` ("What never leaves"): a service key never appears in
+  code or resources served to a client; a key imposed client-side by a third
+  party is restricted there and treated as public.
+
+Minor version: backward-compatible new rules.
+
+### Operations
+
+Update the marketplace, then the plugin, and open a new session:
+`claude plugin marketplace update socle-agents-en`, then
+`claude plugin update socle-en@socle-agents-en`.
+
 ## 0.13.0 — 05/12/2026
 
 French work opened on 28/11/2026 at 18:10:53 (Europe/Brussels) as
