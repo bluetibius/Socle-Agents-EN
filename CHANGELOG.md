@@ -1,5 +1,31 @@
 # Changelog
 
+## 0.13.0 — 05/12/2026
+
+French work opened on 28/11/2026 at 18:10:53 (Europe/Brussels) as
+0.11.0-dev.20261128181053, renumbered 0.13.0 on 05/12/2026: version 0.11.0
+was not published (see 0.12.0). No existing name changes.
+
+### New
+
+- The 19 baseline skills are installable in Codex and Gemini CLI from a shared
+  location. The [portability guide](PORTABILITY.md) also covers importing them
+  into ChatGPT and reusing them in Gems.
+- Skill and role descriptions are explicit YAML strings, checked by
+  `bin/verify.sh`. The baseline provides a Gemini CLI import for its
+  repository instructions (`GEMINI.md`).
+- Roles can be reused with an explicit brief and permissions configured in the
+  host tool. `routing` and `multi-agent-mission` no longer assume the
+  delegation limits of a particular tool.
+
+Minor version: backward-compatible capabilities.
+
+### Operations
+
+Update the marketplace, then the plugin, and open a new session:
+`claude plugin marketplace update socle-agents-en`, then
+`claude plugin update socle-en@socle-agents-en`.
+
 ## 0.12.0 — 05/12/2026
 
 French work opened on 05/12/2026 at 09:27:41 (Europe/Brussels), under

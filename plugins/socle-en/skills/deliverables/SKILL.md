@@ -1,6 +1,6 @@
 ---
 name: deliverables
-description: Deliverables passed between roles (requirements sheet, ADR, mockup, migration plan, technical plan, qualification plan, incident report): templates, filing, citing. Load to produce, consume or brief a deliverable.
+description: "Deliverables passed between roles (requirements sheet, ADR, mockup, migration plan, technical plan, qualification plan, incident report): templates, filing, citing. Load to produce, consume or brief a deliverable."
 ---
 
 # Work deliverables

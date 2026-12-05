@@ -1,6 +1,6 @@
 ---
 name: critical-analysis
-description: Produce a multi-axis critical project report in PDF without modifying the audited project. Use for a security, logic, quality, usage and UX/UI assessment; for a review after fixes, use post-work-verification.
+description: "Produce a multi-axis critical project report in PDF without modifying the audited project. Use for a security, logic, quality, usage and UX/UI assessment; for a review after fixes, use post-work-verification."
 ---
 
 # Critical project analysis

@@ -1,6 +1,6 @@
 ---
 name: repository-instructions
-description: Write or review a repository's AGENTS.md / CLAUDE.md / GEMINI.md: content, exclusions, one file read by every tool. Load to create a repository, write or check these files, or make a rule permanent.
+description: "Write or review a repository's AGENTS.md / CLAUDE.md / GEMINI.md: content, exclusions, one file read by every tool. Load to create a repository, write or check these files, or make a rule permanent."
 ---
 
 # Repository instructions

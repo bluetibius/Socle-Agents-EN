@@ -1,6 +1,6 @@
 ---
 name: verification-and-done
-description: What "done" means and how to prove it: gate, execution machine, proof, interface verification. Load before declaring work done, running tests or a gate, or writing a closing report.
+description: "What \"done\" means and how to prove it: gate, execution machine, proof, interface verification. Load before declaring work done, running tests or a gate, or writing a closing report."
 ---
 
 # Verify, finish

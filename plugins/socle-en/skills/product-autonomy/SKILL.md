@@ -1,6 +1,6 @@
 ---
 name: product-autonomy
-description: Autonomy doctrine: the code builds the product, the product runs itself (six autonomies, ten questions, verdicts). Load to design, qualify or audit a feature, or when a business datum, date or recurring task requires code or regular human intervention.
+description: "Autonomy doctrine: the code builds the product, the product runs itself (six autonomies, ten questions, verdicts). Load to design, qualify or audit a feature, or when a business datum, date or recurring task requires code or regular human intervention."
 ---
 
 # Product autonomy

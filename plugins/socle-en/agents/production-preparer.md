@@ -1,6 +1,6 @@
 ---
 name: production-preparer
-description: Prepares a production release without running it (prerequisites, read-only dry run and preflight, served state, steps for the human). Use when a version qualified in test must go to production.
+description: "Prepares a production release without running it (prerequisites, read-only dry run and preflight, served state, steps for the human). Use when a version qualified in test must go to production."
 tools: Read, Grep, Glob, Bash
 model: sonnet
 skills: guarded-production, versioning-and-release, secrets-and-security, working-principles

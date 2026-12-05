@@ -1,6 +1,6 @@
 ---
 name: memory-and-roadmap
-description: Shared product memory and roadmap: read before, record during, reconcile at closing, proof levels, concurrent writes. Load at the start and end of any piece of work, and when the owner decides something new.
+description: "Shared product memory and roadmap: read before, record during, reconcile at closing, proof levels, concurrent writes. Load at the start and end of any piece of work, and when the owner decides something new."
 ---
 
 # Memory and roadmap

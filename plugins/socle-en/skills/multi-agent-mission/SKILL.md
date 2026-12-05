@@ -1,6 +1,6 @@
 ---
 name: multi-agent-mission
-description: Template for a multi-agent mission: prior reading, lanes, delivery sequence, refutation review, audit, final report. Load to orchestrate subagents or parallel sessions, write a mission prompt or run a lane.
+description: "Template for a multi-agent mission: prior reading, lanes, delivery sequence, refutation review, audit, final report. Load to orchestrate subagents or parallel sessions, write a mission prompt or run a lane."
 ---
 
 # Multi-agent mission
@@ -36,9 +36,9 @@ skill.
 
 The orchestrator **and every** sub-agent read: this template, the common rules
 (`working-principles` and the profile), the `AGENTS.md` of every repository
-touched. A sub-agent does not see the mission prompt: the orchestrator passes it
-the delta that concerns it and points it to this template rather than copying
-its content.
+touched. The orchestrator gives each subagent the part of the mission it needs
+and points it to this template. The brief must suffice whatever context the
+subagent inherits.
 
 ## 2. Measurement
 

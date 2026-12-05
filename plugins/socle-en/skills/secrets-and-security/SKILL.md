@@ -1,6 +1,6 @@
 ---
 name: secrets-and-security
-description: Secrets and security: what never leaves, entry points, SSRF, redacted logs, privacy, dependencies, audits. Load before a report, commit or log that may contain a secret or personal data, before touching auth, permissions, outgoing requests, collection or dependencies, and for an audit.
+description: "Secrets and security: what never leaves, entry points, SSRF, redacted logs, privacy, dependencies, audits. Load before a report, commit or log that may contain a secret or personal data, before touching auth, permissions, outgoing requests, collection or dependencies, and for an audit."
 ---
 
 # Secrets and security

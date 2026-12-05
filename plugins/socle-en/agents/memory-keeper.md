@@ -1,6 +1,6 @@
 ---
 name: memory-keeper
-description: Does the documentation closing of a piece of work in the product memory and roadmap, without overwriting concurrent writes. Use at the end of any piece of work or when the owner decides something to record.
+description: "Does the documentation closing of a piece of work in the product memory and roadmap, without overwriting concurrent writes. Use at the end of any piece of work or when the owner decides something to record."
 tools: Read, Grep, Glob, Bash, Edit, Write
 model: sonnet
 skills: memory-and-roadmap, working-principles, secrets-and-security

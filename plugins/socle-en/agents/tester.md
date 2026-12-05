@@ -1,6 +1,6 @@
 ---
 name: tester
-description: Designs a change's test strategy, writes the tests (regression, hermetic, structural) and qualifies behaviour in test (journeys, responsive, errors, served version). Use as soon as observable behaviour changes.
+description: "Designs a change's test strategy, writes the tests (regression, hermetic, structural) and qualifies behaviour in test (journeys, responsive, errors, served version). Use as soon as observable behaviour changes."
 tools: Read, Grep, Glob, Bash, Edit, Write
 model: sonnet
 skills: hermetic-tests, verification-and-done, deliverables, ux-doctrine

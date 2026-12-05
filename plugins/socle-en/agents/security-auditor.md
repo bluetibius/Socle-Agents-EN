@@ -1,6 +1,6 @@
 ---
 name: security-auditor
-description: Full read-only security audit of a product (threat model, entry points, secrets, dependencies, served configuration measured in test). Use before a first production release or after an architecture or exposure change. For a single change: security-review. Fixes nothing.
+description: "Full read-only security audit of a product (threat model, entry points, secrets, dependencies, served configuration measured in test). Use before a first production release or after an architecture or exposure change. For a single change: security-review. Fixes nothing."
 tools: Read, Grep, Glob, Bash
 model: opus
 skills: secrets-and-security, data-and-migrations, safe-operations, guarded-production, working-principles, parallel-git-work

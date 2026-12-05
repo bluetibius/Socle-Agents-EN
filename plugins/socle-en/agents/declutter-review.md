@@ -1,6 +1,6 @@
 ---
 name: declutter-review
-description: Declutter review of a screen: states its purpose, tests each element against it, returns what can be removed, folded, merged or moved. Use on a screen that feels heavy. Fixes nothing.
+description: "Declutter review of a screen: states its purpose, tests each element against it, returns what can be removed, folded, merged or moved. Use on a screen that feels heavy. Fixes nothing."
 tools: Read, Grep, Glob
 model: sonnet
 skills: ux-doctrine, working-principles

@@ -1,6 +1,6 @@
 ---
 name: instructions-writer
-description: Writes or checks a repository's instructions (AGENTS.md, CLAUDE.md/GEMINI.md as imports): short, actionable, no copy of common rules. Use to create, audit or add a permanent rule.
+description: "Writes or checks a repository's instructions (AGENTS.md, CLAUDE.md/GEMINI.md as imports): short, actionable, no copy of common rules. Use to create, audit or add a permanent rule."
 tools: Read, Grep, Glob, Bash, Edit, Write
 model: sonnet
 skills: repository-instructions, working-principles

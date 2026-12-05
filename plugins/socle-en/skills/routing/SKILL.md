@@ -1,22 +1,21 @@
 ---
 name: routing
-description: Choose at the start of any piece of work which of the kit's roles to launch or rule out (proportion, signals, typical paths, escalation). Load before delegating and when the work changes nature.
+description: "Choose at the start of any piece of work which of the kit's roles to launch or rule out (proportion, signals, typical paths, escalation). Load before delegating and when the work changes nature."
 ---
 
 # Routing
 
-The main session is the orchestrator: only it starts agents (a sub-agent cannot
-start others). This skill tells it **whom to start, and whom not to**. For an
-ambiguous case, the `router` agent measures the ground and returns a plan; the
-session carries it out.
+The main session orchestrates and owns delegation across tools. This skill
+helps it select the roles it needs. For an ambiguous case, the `router` agent
+measures the ground and returns a plan for the session to carry out.
 
 ## Proportion
 
 - Start from **the lightest**: the session alone. A role is added only on a
   **measured signal** in the work (files, contracts, schema, interface), never on
   principle nor because it exists.
-- Each agent starts without context and has a cost: a role that brings no
-  deliverable of its own is not started.
+- Each delegation has a cost and needs a sufficient brief. Delegate roles
+  that produce a deliverable of their own.
 - A role set aside is **named, with its reason**, in the announced plan.
 
 ## Signals → roles

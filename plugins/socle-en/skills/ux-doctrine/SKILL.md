@@ -1,6 +1,6 @@
 ---
 name: ux-doctrine
-description: Generic UX/UI doctrine: principles, four spaces, minimal text, navigation, states, forms, anti-patterns. Load to design, change or review an interface; the project's design system prevails.
+description: "Generic UX/UI doctrine: principles, four spaces, minimal text, navigation, states, forms, anti-patterns. Load to design, change or review an interface; the project's design system prevails."
 ---
 
 # UX doctrine

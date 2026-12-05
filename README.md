@@ -48,7 +48,7 @@ declared as a deviation, with its withdrawal condition.
 
 ### Reports on request
 
-In a project, ask for example:
+In Claude Code, ask for example:
 
 ```
 /socle-en:critical-analysis Analyse this project: security, logic, quality, usage and UX/UI. Deliver the PDF outside the project, without writing anything in it.
@@ -65,9 +65,8 @@ The main session orchestrates; the `routing` skill (or the `router` agent) says
 which roles are useful for a given piece of work. A localised bug does not need
 an architect.
 
-A "no" in the last column is guaranteed by the tool list, except for the agents
-that keep a shell to measure: their read-only status relies on the "Read-only
-shell" rule of `working-principles`.
+In Claude Code, the tool list limits roles marked “no”. Roles that keep a shell
+for measurements also follow the “Read-only shell” rule in `working-principles`.
 
 | Phase | Agent | Deliverable or role | Writes? |
 |---|---|---|---|
@@ -104,10 +103,10 @@ Claude Code, from a local clone or a Git remote:
 /plugin install socle-en@socle-agents-en
 ```
 
-Skills become `socle-en:<skill>` and agents are offered for delegation. For
-another tool, point its instructions to the `SKILL.md` files (an open format),
-for example from a repository's `AGENTS.md`. Install one language only: the
-English and French plugins carry the same rules.
+Skills become `socle-en:<skill>` and agents are offered for delegation.
+Install one language only. The English and French plugins carry the same rules.
+
+For Codex, ChatGPT, and Gemini, see the [portability guide](PORTABILITY.md).
 
 ## Linking to an installation
 

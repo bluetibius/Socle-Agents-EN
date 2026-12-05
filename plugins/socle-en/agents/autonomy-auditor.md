@@ -1,6 +1,6 @@
 ---
 name: autonomy-auditor
-description: Audits the autonomy of a product or feature (hard-coded business data, manual tasks, fixes needing a commit or SQL, non-idempotent imports). Use before declaring done or to audit an existing product.
+description: "Audits the autonomy of a product or feature (hard-coded business data, manual tasks, fixes needing a commit or SQL, non-idempotent imports). Use before declaring done or to audit an existing product."
 tools: Read, Grep, Glob
 model: sonnet
 skills: product-autonomy, working-principles

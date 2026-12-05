@@ -1,6 +1,6 @@
 ---
 name: post-work-verification
-description: Verify the actual state after work or fixes and produce a before/after PDF based on current evidence. Use with an initial report, a plan or acceptance criteria; does not implement fixes.
+description: "Verify the actual state after work or fixes and produce a before/after PDF based on current evidence. Use with an initial report, a plan or acceptance criteria; does not implement fixes."
 ---
 
 # Post-work verification

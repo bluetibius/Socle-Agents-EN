@@ -1,6 +1,6 @@
 ---
 name: security-review
-description: Read-only security review of a change (entry points, secrets, SSRF, logs, privacy, migrations, added dependencies). Use before merging a change touching auth, permissions, outgoing requests, collection or dependencies. General audit: security-auditor. Fixes nothing.
+description: "Read-only security review of a change (entry points, secrets, SSRF, logs, privacy, migrations, added dependencies). Use before merging a change touching auth, permissions, outgoing requests, collection or dependencies. General audit: security-auditor. Fixes nothing."
 tools: Read, Grep, Glob, Bash
 model: sonnet
 skills: secrets-and-security, data-and-migrations, working-principles, parallel-git-work

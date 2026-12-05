@@ -1,6 +1,6 @@
 ---
 name: technical-analyst
-description: Produces the technical plan of a change (steps per file, tests, pitfalls, version rank, lanes). Use when more than a few files are touched or the order is unclear. Read-only on the code.
+description: "Produces the technical plan of a change (steps per file, tests, pitfalls, version rank, lanes). Use when more than a few files are touched or the order is unclear. Read-only on the code."
 tools: Read, Grep, Glob, Write
 model: sonnet
 skills: deliverables, parallel-git-work, hermetic-tests, versioning-and-release

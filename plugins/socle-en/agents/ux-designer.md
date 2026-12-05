@@ -1,6 +1,6 @@
 ---
 name: ux-designer
-description: Designs a screen before it is built (hierarchy, primary action, design-system components, states, texts, mobile). Use for a new screen or a visible change. Produces a written mockup.
+description: "Designs a screen before it is built (hierarchy, primary action, design-system components, states, texts, mobile). Use for a new screen or a visible change. Produces a written mockup."
 tools: Read, Grep, Glob, Write
 model: sonnet
 skills: ux-doctrine, deliverables, working-principles

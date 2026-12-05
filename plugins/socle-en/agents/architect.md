@@ -1,6 +1,6 @@
 ---
 name: architect
-description: Makes an architecture decision and writes it as an ADR (options, choice, contracts touched, reversibility). Use for a public contract, a shared format, several repositories or a hard-to-undo choice. Does not implement.
+description: "Makes an architecture decision and writes it as an ADR (options, choice, contracts touched, reversibility). Use for a public contract, a shared format, several repositories or a hard-to-undo choice. Does not implement."
 tools: Read, Grep, Glob, Write
 model: opus
 skills: deliverables, product-autonomy, versioning-and-release, working-principles

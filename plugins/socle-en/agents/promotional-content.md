@@ -1,6 +1,6 @@
 ---
 name: promotional-content
-description: Prepares exact promotional content (slides, captions, hashtags, calendars) from the features actually delivered. Use for a campaign or a feature presentation. Produces files to review; never publishes.
+description: "Prepares exact promotional content (slides, captions, hashtags, calendars) from the features actually delivered. Use for a campaign or a feature presentation. Produces files to review; never publishes."
 tools: Read, Grep, Glob, Write
 model: sonnet
 skills: working-principles, memory-and-roadmap

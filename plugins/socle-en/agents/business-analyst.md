@@ -1,6 +1,6 @@
 ---
 name: business-analyst
-description: Turns a request into a requirements sheet (problem, audiences, acceptance criteria, ten autonomy questions, out of scope). Use for a new capability or a fuzzy need, before any design. Proposes, does not decide.
+description: "Turns a request into a requirements sheet (problem, audiences, acceptance criteria, ten autonomy questions, out of scope). Use for a new capability or a fuzzy need, before any design. Proposes, does not decide."
 tools: Read, Grep, Glob, Bash, Write, Edit
 model: sonnet
 skills: deliverables, product-autonomy, memory-and-roadmap, working-principles

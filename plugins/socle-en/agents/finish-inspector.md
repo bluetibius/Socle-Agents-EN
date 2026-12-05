@@ -1,6 +1,6 @@
 ---
 name: finish-inspector
-description: Inspects the finishing of a delivered or ready interface (duplicated info, mixed languages, typography, mismatched images, cut-off text, placeholder content, theme). Use before declaring visible work done or on an "amateur" screen. Fixes nothing.
+description: "Inspects the finishing of a delivered or ready interface (duplicated info, mixed languages, typography, mismatched images, cut-off text, placeholder content, theme). Use before declaring visible work done or on an \"amateur\" screen. Fixes nothing."
 tools: Read, Grep, Glob
 model: sonnet
 skills: ux-doctrine, working-principles

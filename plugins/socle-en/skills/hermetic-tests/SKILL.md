@@ -1,6 +1,6 @@
 ---
 name: hermetic-tests
-description: Hermetic tests and guards: no dependency on the network, neighbouring repositories or real services, anonymised fixtures, structural tests. Load to write or review tests, add a test entry point or automate an architecture rule.
+description: "Hermetic tests and guards: no dependency on the network, neighbouring repositories or real services, anonymised fixtures, structural tests. Load to write or review tests, add a test entry point or automate an architecture rule."
 ---
 
 # Hermetic tests

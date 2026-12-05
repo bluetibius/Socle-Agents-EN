@@ -1,6 +1,6 @@
 ---
 name: incident-diagnostician
-description: Diagnoses an incident read-only (symptoms, timeline, cause, impact, proposed unapplied fix, prevention). Use when something misbehaves in test or production. Writes nothing to environments.
+description: "Diagnoses an incident read-only (symptoms, timeline, cause, impact, proposed unapplied fix, prevention). Use when something misbehaves in test or production. Writes nothing to environments."
 tools: Read, Grep, Glob, Bash, Write
 model: sonnet
 skills: safe-operations, data-and-migrations, secrets-and-security, deliverables, working-principles, parallel-git-work

@@ -12,11 +12,16 @@ field() { # field <file> <name>: value of a front-matter field
   awk -v k="$2" 'NR==1 && $0!="---"{exit} NR>1 && $0=="---"{exit} NR>1 && index($0,k": ")==1{sub(k": ",""); print; exit}' "$1"
 }
 
+valid_description() { # Descriptions use JSON strings, which are compatible with YAML.
+  python3 -I -c 'import json, sys; value = json.loads(sys.argv[1]); sys.exit(not isinstance(value, str) or not value.strip())' \
+    "$(field "$1" description)" 2>/dev/null
+}
+
 # 1. Skills: front matter with name == folder, and a description.
 for f in plugins/*/skills/*/SKILL.md; do
   d=$(basename "$(dirname "$f")")
   [ "$(field "$f" name)" = "$d" ] || ko "$f: name differs from the folder ($d)"
-  [ -n "$(field "$f" description)" ] || ko "$f: missing description"
+  valid_description "$f" || ko "$f: description must be a double-quoted YAML string"
 done
 ok "skills: $(ls plugins/*/skills/*/SKILL.md | wc -l | tr -d ' ') checked"
 
@@ -24,13 +29,14 @@ ok "skills: $(ls plugins/*/skills/*/SKILL.md | wc -l | tr -d ' ') checked"
 for f in plugins/*/agents/*.md; do
   n=$(basename "$f" .md)
   [ "$(field "$f" name)" = "$n" ] || ko "$f: name differs from the file"
-  [ -n "$(field "$f" description)" ] || ko "$f: missing description"
+  valid_description "$f" || ko "$f: description must be a double-quoted YAML string"
   plugin=$(echo "$f" | cut -d/ -f2)
   for s in $(field "$f" skills | tr ',' ' '); do
     [ -f "plugins/$plugin/skills/$s/SKILL.md" ] || ko "$f: unknown skill \"$s\""
   done
 done
 ok "agents: $(ls plugins/*/agents/*.md | wc -l | tr -d ' ') checked"
+
 
 # 2b. Read-only agents: no Edit; a shell is allowed only with the
 #     "Read-only shell" rule of working-principles cited in the body.
@@ -76,7 +82,7 @@ else
 fi
 
 # 3. Relative links of the baseline's Markdown files.
-for f in $(find plugins -name '*.md'); do
+for f in README.md PORTABILITY.md $(find plugins -name '*.md'); do
   for target in $(grep -oE '\]\([^)#:]+\)' "$f" | sed 's/^](//; s/)$//'); do
     [ -e "$(dirname "$f")/$target" ] || ko "$f: broken link to $target"
   done
@@ -94,6 +100,7 @@ ok "manifests and version $version"
 
 # 5. Instructions: CLAUDE.md is only the import of AGENTS.md.
 [ "$(tr -d '[:space:]' < CLAUDE.md)" = "@AGENTS.md" ] || ko "CLAUDE.md is not the single @AGENTS.md import"
+[ "$(tr -d '[:space:]' < GEMINI.md)" = "@AGENTS.md" ] || ko "GEMINI.md is not the single @AGENTS.md import"
 
 # 6. Genericity. The baseline names no installation: no personal path, no
 #    private IP address, no real domain. Terms specific to a given

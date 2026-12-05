@@ -1,6 +1,6 @@
 ---
 name: safe-operations
-description: Run a product without surprises: scheduled tasks, locks, actions touching real people, deployment and measuring what is served, incidents. Load before deploying, enabling/suspending a task, launching an import or notification, or diagnosing an incident.
+description: "Run a product without surprises: scheduled tasks, locks, actions touching real people, deployment and measuring what is served, incidents. Load before deploying, enabling/suspending a task, launching an import or notification, or diagnosing an incident."
 ---
 
 # Safe operations

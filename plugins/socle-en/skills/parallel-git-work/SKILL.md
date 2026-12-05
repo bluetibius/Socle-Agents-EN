@@ -1,6 +1,6 @@
 ---
 name: parallel-git-work
-description: Git rules for parallel work: measure the state, one worktree per piece of work, reserve a version number, integrate by merge, checkout freshness. Load before any Git write (commit, push, stash, reset, deleting a branch/worktree), before an audit or review citing code, and before opening a version or deploying to test.
+description: "Git rules for parallel work: measure the state, one worktree per piece of work, reserve a version number, integrate by merge, checkout freshness. Load before any Git write (commit, push, stash, reset, deleting a branch/worktree), before an audit or review citing code, and before opening a version or deploying to test."
 ---
 
 # Git and parallel work
