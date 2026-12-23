@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.15.0 — 23/12/2026
+
+### New
+
+- `screen-developer` agent (French `developpeur-ecran`): carries out or
+  qualifies a visible step by checking it in the browser, which `developer` and
+  `tester` cannot do with their tool list.
+- `scout` agent (French `eclaireur`): read-only search and reading, on a light
+  model.
+- `routing`: signals for these two roles.
+- `phased-work`: a discussion that becomes multi-step work restarts in a new
+  session on the standard model; no general-purpose agent when a role fits.
+
+Minor rank: backward-compatible additions.
+
 ## 0.14.0 — 05/12/2026
 
 French work opened on 18/11/2026 as 0.9.0-dev.20261118181843, renumbered

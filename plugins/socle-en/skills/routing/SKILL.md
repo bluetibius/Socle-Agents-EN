@@ -35,6 +35,8 @@ measures the ground and returns a plan for the session to carry out.
 | observable behaviour changed | `tester` (at minimum: a regression test) |
 | multi-step work to carry from start to finish | `phased-work` (one phase or one step per agent) |
 | parallel lanes of a mission | `developer`, one instance per lane |
+| step to carry out or qualify by looking at the screen | `screen-developer` |
+| broad reading or search before deciding | `scout` |
 | new feature or evolving data | `autonomy-auditor` before "done" |
 | a result declared by another agent or a lane | `refutation-reviewer` |
 | incident in progress | `incident-diagnostician`, then new routing for the fix |

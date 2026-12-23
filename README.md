@@ -70,6 +70,7 @@ for measurements also follow the “Read-only shell” rule in `working-principl
 
 | Phase | Agent | Deliverable or role | Writes? |
 |---|---|---|---|
+| Cross-cutting | `scout` | searches and reads, short answer | no |
 | Routing | `router` | intervention plan: roles kept and set aside | no |
 | Need | `business-analyst` | requirements record, criteria, ten questions | documentation |
 | Design | `architect` | architecture decision record (ADR) | documentation |
@@ -78,6 +79,7 @@ for measurements also follow the “Read-only shell” rule in `working-principl
 | Plan | `technical-analyst` | technical plan, lanes | documentation |
 | Plan / build | `tester` | qualification plan, tests | tests |
 | Build | `developer` | one lane up to the gate | code |
+| Build | `screen-developer` | a visible step, checked in the browser | code |
 | Build | `devops` | delivery and operations tooling | tooling |
 | Verification | `gate-runner` | gate and evidence | no |
 | Verification | `security-review` | targeted review of a change | no |

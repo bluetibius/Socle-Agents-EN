@@ -41,6 +41,13 @@ step's files must be able to carry it out.
 Both modes produce the same files; one can switch from one to the other at any
 step.
 
+## From discussion to work
+
+When a discussion (need, architecture) leads to several steps to carry out, the
+session does not chain them in the same conversation: it writes the handoff
+files and proposes to resume in a new session, on the standard model, with this
+skill.
+
 ## Autonomous mode
 
 0. **Opening** (session): `routing` for the roles; checkout freshness,
@@ -48,7 +55,7 @@ step.
    `versioning-and-release`); memory and roadmap read if the profile designates
    them (`memory-and-roadmap`).
 1. **Analysis**: a sub-agent (`business-analyst` for a need, otherwise a
-   reading agent on a light model) writes `analyse.md` and returns only the
+   agent on a light model) writes `analyse.md` and returns only the
    list of open questions.
 2. **Questions, in a single round**: the session asks the owner **all** the
    decisive questions at once (scope, contract, data, visible behaviour,
@@ -57,8 +64,9 @@ step.
    what follows, unless the owner says otherwise.
 3. **Specification**: a sub-agent (`technical-analyst`, preceded by the design
    roles that routing retains) writes `spec.md`.
-4. **Steps**: one step = one fresh sub-agent (`developer` or the role the step
-   calls for), briefed with [template-step-brief.md](template-step-brief.md).
+4. **Steps**: one step = one fresh sub-agent (`developer`,
+   `screen-developer` if the evidence requires seeing the interface, or the role
+   the step calls for; no general-purpose agent when a role fits), briefed with [template-step-brief.md](template-step-brief.md).
    Steps run one after another in the work's worktree, in the order of the
    spec. Steps the spec declares independent may become parallel lanes
    (`multi-agent-mission`).
